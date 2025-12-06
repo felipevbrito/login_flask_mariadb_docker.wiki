@@ -152,6 +152,18 @@ Rota | Método | Descrição
 <p data-start="2703" data-end="2744">HTTPS completo no Docker para produção.</p>
 </li>
 <li data-start="2745" data-end="2784">
+<p data-start="2747" data-end="2784">Criação de util com:
+-validacao de CPF;
+-validacao de E-mail;
+-transforma data do banco de dados em padrao PT-BR;
+-transforma data PT-BR em padrao do banco de dados; 
+-transforma datetime em padrao PT-BR(data e hora);
+-transforma PT-BR(data e hora) em padrao datetime;
+.</p>
+</li>
+
+</li>
+<li data-start="2745" data-end="2784">
 <p data-start="2747" data-end="2784">Internacionalização / multilínguas.</p>
 </li>
 </ul>
