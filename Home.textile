@@ -1,0 +1,18 @@
+🏠 Home — Documentação do Sistema
+
+Bem-vindo à documentação oficial do projeto!
+Aqui você encontrará informações sobre arquitetura, módulos principais, APIs e guias para contribuidores.
+
+📚 Índice Geral
+
+[🔐 Login](https://github.com/felipevbrito/login_flask_mariadb_docker/wiki/Home/Login)
+
+🧾 Cadastro de Usuários
+
+🔄 Recuperação de Senha
+
+⚙️ Arquitetura do Sistema
+
+[📡 API - Endpoints](https://github.com/felipevbrito/login_flask_mariadb_docker/wiki/Home/API)
+
+🛠️ Guia de Contribuição
