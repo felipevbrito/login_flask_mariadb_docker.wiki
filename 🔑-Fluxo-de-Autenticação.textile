@@ -1,0 +1,27 @@
+
+Página muito importante para esse projeto.
+
+Conteúdo:
+
+Login
+
+Registro
+
+Logout
+
+Recuperação de senha
+
+Exemplo:
+
+login.html → routes.py → controllers.py → models/auth.py
+
+
+Explicação dos arquivos:
+
+auth/routes.py: define as rotas
+
+auth/controllers.py: lógica do login
+
+auth/forms.py: formulários Flask-WTF
+
+auth/validators.py: validações customizadas
