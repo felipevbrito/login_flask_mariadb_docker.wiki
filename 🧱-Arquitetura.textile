@@ -1,5 +1,3 @@
- Arquitetura do Projeto
-
 Explica a organização geral:
 
 program_login/
