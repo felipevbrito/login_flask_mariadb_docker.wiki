@@ -1,5 +1,3 @@
-🚀 Instalação e Execução
-
 Conteúdo:
 
 Requisitos:
