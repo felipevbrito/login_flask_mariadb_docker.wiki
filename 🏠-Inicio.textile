@@ -1,4 +1,4 @@
-🏠 Home — Documentação do Sistema
+ Home — Documentação do Sistema
 
 Bem-vindo à documentação oficial do projeto!
 Aqui você encontrará informações sobre arquitetura, módulos principais, etc.
