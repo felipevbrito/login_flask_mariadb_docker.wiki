@@ -1,18 +1,30 @@
 🏠 Home — Documentação do Sistema
 
 Bem-vindo à documentação oficial do projeto!
-Aqui você encontrará informações sobre arquitetura, módulos principais, APIs e guias para contribuidores.
+Aqui você encontrará informações sobre arquitetura, módulos principais, etc.
 
-📚 Índice Geral
+Conteúdo:
 
-[🔐 Login](https://github.com/felipevbrito/login_flask_mariadb_docker/wiki/Home/Login)
+O que é o projeto program_login
 
-🧾 Cadastro de Usuários
+Objetivo (ex: sistema de autenticação, base para apps Flask, etc.)
 
-🔄 Recuperação de Senha
+Tecnologias usadas:
 
-⚙️ Arquitetura do Sistema
+Python
 
-[📡 API - Endpoints](https://github.com/felipevbrito/login_flask_mariadb_docker/wiki/Home/API)
+Flask
 
-🛠️ Guia de Contribuição
+Flask-Login / Flask-WTF (se usar)
+
+Docker
+
+Link para:
+
+Instalação
+
+Arquitetura
+
+Autenticação
+
+Templates
