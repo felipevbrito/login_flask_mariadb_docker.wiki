@@ -28,3 +28,20 @@ Arquitetura
 Autenticação
 
 Templates
+
+
+
+Resumo visual da wiki
+├── Instalação e Execução
+├── Arquitetura
+├── Autenticação
+├── Módulos
+│   ├── app_login
+│   ├── auth
+│   ├── users
+│   └── home
+├── Templates
+├── Static
+├── Docker
+├── Páginas de Erro
+└── Contribuição
